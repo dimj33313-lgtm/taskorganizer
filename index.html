@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Задачник — органайзер задач для Android</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f5f6fb; --card:#ffffff; --text:#1c1f2b; --muted:#5b6074; --accent:#3f51b5; --accent-dark:#303f9f; --line:#e3e5f0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12141c; --card:#1b1e2a; --text:#eceef7; --muted:#a3a8bf; --accent:#7986cb; --accent-dark:#9fa8da; --line:#2b2f40; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: linear-gradient(135deg, #3f51b5, #303f9f); color:#fff; padding: 56px 0 64px; text-align:center; }
+  .hero img.icon { width:112px; height:112px; border-radius:26px; box-shadow:0 8px 24px rgba(0,0,0,.35); }
+  .hero h1 { margin:18px 0 6px; font-size:2.4rem; }
+  .hero p.lead { margin:0 auto 26px; max-width:560px; font-size:1.1rem; opacity:.95; }
+  .btn { display:inline-block; background:#fff; color:#303f9f; font-weight:700; text-decoration:none; padding:14px 30px; border-radius:999px; font-size:1.05rem; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+  .btn:hover { transform: translateY(-1px); }
+  .hero small { display:block; margin-top:14px; opacity:.85; }
+  section { padding: 44px 0 8px; }
+  h2 { font-size:1.55rem; margin:0 0 20px; }
+  .shots { display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
+  .shots figure { margin:0; width:210px; text-align:center; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); box-shadow:0 4px 14px rgba(0,0,0,.12); }
+  .shots figcaption { margin-top:8px; color:var(--muted); font-size:.95rem; }
+  .features { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; padding:0; list-style:none; margin:0; }
+  .features li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+  .features b { display:block; margin-bottom:4px; color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 24px; }
+  .card ol { margin:8px 0 0; padding-left:22px; }
+  .qr { text-align:center; }
+  .qr img { width:170px; height:170px; image-rendering: pixelated; background:#fff; border-radius:8px; }
+  .two { display:grid; grid-template-columns: 1fr 220px; gap:20px; align-items:center; }
+  @media (max-width: 640px) { .two { grid-template-columns: 1fr; } }
+  a { color: var(--accent); }
+  footer { text-align:center; color:var(--muted); padding:40px 0 48px; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="icon.png" alt="Иконка приложения Задачник">
+    <h1>Задачник</h1>
+    <p class="lead">Задачи по категориям и приоритетам: поиск, фильтры и сортировка без интернета</p>
+    <a class="btn" href="https://github.com/dimj33313-lgtm/taskorganizer/releases/latest">Установить (скачать APK)</a>
+    <small>Для телефонов на Android · версия 1.0 · бесплатно</small>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Как выглядит приложение</h2>
+    <div class="shots">
+      <figure><img src="screen1.png" alt="Список задач"><figcaption>Список задач</figcaption></figure>
+      <figure><img src="screen2.png" alt="Новая задача"><figcaption>Новая задача</figcaption></figure>
+      <figure><img src="screen3.png" alt="Настройки"><figcaption>Настройки</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ключевые функции</h2>
+    <ul class="features">
+      <li><b>Добавление и редактирование</b>Создавайте задачу за несколько секунд и меняйте её текст, категорию и приоритет.</li>
+      <li><b>Категории</b>«Покупки», «Работа», «Учёба» и «Личное»: нужная категория открывается одним нажатием.</li>
+      <li><b>Приоритеты</b>Высокий, средний или низкий приоритет, чтобы не упустить главное.</li>
+      <li><b>Поиск и сортировка</b>Поиск по тексту задачи и сортировка по дате, приоритету или алфавиту.</li>
+      <li><b>Отметка выполнения</b>Отмечайте сделанное, следите за статистикой и скрывайте выполненные задачи в настройках.</li>
+      <li><b>Данные на телефоне</b>Всё хранится на устройстве, интернет и регистрация не нужны.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Для кого</h2>
+    <div class="card">
+      Для студентов, которым нужно держать в порядке учёбу и личные дела, для тех, кто ведёт список покупок, и для всех, кто хочет планировать день без сложных программ.
+    </div>
+  </section>
+
+  <section>
+    <h2>Как установить</h2>
+    <div class="card two">
+      <div>
+        <ol>
+          <li>Нажмите кнопку «Установить» и скачайте файл с расширением <b>.apk</b> со страницы релиза (раздел Assets).</li>
+          <li>Откройте скачанный файл. Если телефон попросит, разрешите установку из этого источника.</li>
+          <li>Нажмите «Установить». Если появится предупреждение Play Protect, выберите «Всё равно установить».</li>
+          <li>Откройте «Задачник» на рабочем столе.</li>
+        </ol>
+        <p style="margin-bottom:0;color:var(--muted)">Приложение работает на Android. На iPhone этот файл установить нельзя.</p>
+      </div>
+      <div class="qr">
+        <img src="qr.png" alt="QR-код со ссылкой на эту страницу">
+        <div style="color:var(--muted);font-size:.9rem;margin-top:6px">Откройте страницу на телефоне</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Обратная связь</h2>
+    <div class="card">
+      Нашли ошибку или есть идея? Напишите нам на странице проекта в GitHub: <a href="https://github.com/dimj33313-lgtm/taskorganizer/issues">вкладка Issues</a>.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Задачник 1.0 · учебный проект по дисциплине «Программирование мобильных приложений»
+</footer>
+
+</body>
+</html>
